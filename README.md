@@ -98,4 +98,11 @@ This project demonstrates how machine learning can be applied to credit risk cla
 - Jupyter Notebook
 
 ---
+## Data Source
+
+The dataset used in this project is the Statlog (German Credit Data), which is publicly available on the UCI Machine Learning Repository:
+
+https://archive-beta.ics.uci.edu/dataset/144/statlog+german+credit+data
+
+This dataset is widely used for credit risk classification and contains information about loan applicants and their credit history.
 
